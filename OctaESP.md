@@ -1,0 +1,1 @@
+OctaEsp is a line of modules for iot makers without pcb desing experience, you just need donwload the files and send it to a pcb manufacturer
